@@ -214,7 +214,7 @@ The following diagram shows a setup that uses the Hauppauge HD PVR for video
 capture, a USB infrared emitter for controlling the system under test, and
 a USB infrared receiver for recording tests.
 
-<img src="images/stb-tester-setup.svg">
+<img src="images/stb-tester-setup.png">
 
 ### Real video source
 
