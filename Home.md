@@ -14,7 +14,7 @@ stb-tester: Automated User Interface Testing for Set-Top Boxes & Smart TVs.
 * [[Test failures vs. errors, and preconditions]]
 * [[Unix Shell tutorial]]
 * [[Using Jenkins for test scheduling & reporting]]
-* Video-capture hardware for DIY stb-tester rigs
+* [[Video-capture hardware for DIY stb-tester rigs]]
 * Infrared hardware for DIY stb-tester rigs
 * How to configure LIRC
 * How to use multiple LIRC infra-red transceivers
