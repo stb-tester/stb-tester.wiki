@@ -7,7 +7,7 @@ stb-tester: Automated User Interface Testing for Set-Top Boxes & Smart TVs.
 <!-- this comment is necessary to get the right separation between the two lists -->
 
 * [[Introducing stb-tester]]
-* Getting started
+* [[Getting started with stb-tester]]
 * Example script: Double carousel navigation
 * Image-matching parameters
 * [OCR tips](https://github.com/drothlis/stb-tester/blob/master/docs/ocr.md)
