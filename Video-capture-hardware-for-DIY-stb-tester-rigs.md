@@ -1,0 +1,157 @@
+Experience reports of video-capture hardware used with
+stb-tester. (If you have worked with hardware not on
+this list, please [send us](mailto:stb-tester@googlegroups.com) details and we
+will add them to this list.)
+
+Blackmagic Intensity Pro
+------------------------
+
+The [Blackmagic Intensity Pro](
+http://www.blackmagicdesign.com/products/intensity/) is an inexpensive internal
+PCIe video-capture card. It works well for writing test scripts (it takes
+high-quality screenshots because it doesn't use lossy compression), for
+targetted regression tests (when you don't care if some manual intervention is
+occasionally required), and even for extended soak testing as long as you only
+use one card per PC.
+
+**In:** HDMI (no HDCP); HD Component; Composite; S-Video. **Out:** Raw video
+over PCIe bus.
+
+**Driver:** Closed-source Linux driver. Note that the external USB models like
+the Intensity Shuttle do not have a Linux driver.
+
+**Cost:** ~US$190. Note that more than one Intensity Pro card per PC causes
+lock-ups, which reduces the cost-effectiveness in large test rigs.
+
+**Configuration:** The GStreamer *decklinksrc* element requires you to specify
+the input connection used and the video resolution to expect. Change *mode*
+below to match your system under test (use *gst-inspect-1.0 decklinksrc* to see
+allowed values). *device-number* is only necessary if you have more than 1 card
+in the PC.
+
+    [global]
+    source_pipeline = decklinksrc connection=component mode=720p50 device-number=0 ! videoconvert
+
+**Stability:** A single Intensity Pro card is stable, with uptimes of a week or
+more under continuous usage. But when we use more than one card per PC one of
+the cards tends to lock up within 24 hours (it won't deliver video until you
+reboot the PC) or worse, crash the PC.
+
+Teradek VidiU
+-------------
+
+The [Teradek VidiU](http://www.teradek.com/pages/vidiu) is an external
+video-capture device that streams RTMP (flash video) over the network. We
+recommend the VidiU for extended soak testing.
+
+**In:** HDMI (no HDCP). **Out:** H.264 (max. 5Mbps) RTMP.
+
+**Driver:** Not applicable (it's an external streaming device).
+
+**Cost:** ~US$700.
+
+**Configuration:** You'll need to run an [RTMP server](http://www.rtmpd.com),
+configure the VidiU to stream to that server, and use stb-tester with the
+GStreamer *rtmpsrc* element. If you're using Fedora you'll have to install
+*gstreamer1-plugins-bad-freeworld* from the
+[RPM Fusion free](http://rpmfusion.org/) repository (on Ubuntu *rtmpsrc* will
+have been installed automatically when you installed stb-tester). For a
+ready-to-use Ubuntu configuration with an RTMP server already configured see
+[stb-tester/extra/vm](https://github.com/drothlis/stb-tester/tree/master/extra/vm).
+
+    [global]
+    source_pipeline = rtmpsrc location=rtmp://localhost/live/stream-name\ live=1
+
+**Stability:** The VidiU has been rock-solid in our testing so far, with weeks
+at a time of continuous usage. The VidiU's H.264 encoder does stop when the
+input resolution changes (for example when rebooting the system-under-test, the
+manufacturer's splash screen is likely to be a different resolution), and it
+takes the VidiU 20 seconds to recover and start streaming again; this
+[doesn't play nicely](https://github.com/drothlis/stb-tester/pull/214) with
+stb-tester's record-a-video-of-each-testrun functionality, so you won't be able
+to use `stbt batch run` if the system-under-test's resolution will change
+during a single testrun.
+
+Hauppauge HD PVR
+----------------
+
+The [Hauppauge HD PVR](http://www.hauppauge.com/site/products/data_hdpvr.html)
+is an inexpensive external USB video-capture device. We recommend the HD PVR
+for evaluating stb-tester and for writing test scripts, but not for extended
+soak testing.
+
+**In:** HD Component; Composite; S-Video. **Out:** H.264 MPEG-TS over USB.
+
+**Driver:** Open source v4l driver, present in Linux kernel since v2.6.30.
+
+**Cost:** ~US$150. The HD PVR has been discontinued by Hauppauge in favour of
+the [HD PVR 2](http://www.hauppauge.com/site/products/data_hdpvr2-gaming.html)
+which does *not* have a Linux driver, but the original HD PVR can still be
+purchased in bulk orders direct from the manufacturer.
+
+**Configuration:** The HD PVR presents itself as a V4L device such as
+"/dev/video0", so use GStreamer's *v4l2src* element. If you have multiple HD
+PVRs connected to the same PC, use "/dev/v4l/by-id/..." instead of
+"/dev/video0" because the "by-id" path won't change when you reboot the PC. If
+you're using Fedora you'll have to install *gstreamer1-libav* (for an H.264
+decoder) from the [RPM Fusion free](http://rpmfusion.org/) repository (on
+Ubuntu this will have been installed automatically when you installed
+stb-tester).
+
+    [global]
+    source_pipeline = v4l2src device=/dev/video0 ! tsdemux ! h264parse
+    restart_source = True
+
+Use *v4l2-ctl --list-inputs* and *--set-input* to select the HD PVR's
+component, composite or s-video input. (*v4l2-ctl* is from the *v4l-utils*
+package.)
+
+**Stability:** The HD PVR works well as the capture device for a developer
+writing tests with *stbt record*. But for *running* tests continuously in an
+automated test rig, the HD PVR is quite unreliable: Within hours it locks up
+and stops providing video. You have to power-cycle the device before you can
+use it again. Before the permanent lock-up, the HD PVR also suffers from
+transient failures which will affect the results of your test scripts.
+
+ViewCast Osprey 820e
+--------------------
+
+The [ViewCast Osprey 820e](
+http://www.viewcast.com/products/osprey-cards/osprey-820e) is a
+professional-grade internal PCIe video-capture card.
+
+**In:** HDMI (no HDCP); DVI; HD Component; Composite; S-Video. **Out:** Raw
+video over PCIe bus.
+
+**Driver:** An [open-source v4l driver](
+http://www.kernellabs.com/blog/?p=1673) is available but it has not been
+accepted upstream into the Linux kernel. It has been tested with Ubuntu 12.04,
+but it may need some [porting work](
+http://www.kroah.com/log/linux/stable_api_nonsense.html) for newer Linux
+kernels.
+
+**Cost:** ~US$1,800. Each card supports 2 simultaneous inputs, and it has
+high requirements on the CPU and bandwidth of the host PC.
+
+**Stability:** Around 1% of video captures exhibit a distinct colour tint,
+strong enough to make stb-tester's image matching fail.
+
+Standard Definition
+-------------------
+
+I know of organisations successfully using
+[BT878](http://www.linuxtv.org/wiki/index.php/Brooktree_Bt878) and
+[EasyCap](http://www.linuxtv.org/wiki/index.php/Easycap) video-capture hardware
+with stb-tester. Noise in analog signals can be overcome by tweaking
+stb-tester's
+[[image-matching parameters]].
+
+Software capture
+----------------
+
+This is the very opposite of video-capture *hardware*, but I'll mention it here
+anyway. If you can install GStreamer on your system-under-test, then you can
+write a GStreamer element to grab video directly from the framebuffer and
+stream it to a GStreamer network source on the test-runner PC. For an example
+see the [DirectFB surface source](
+https://bugzilla.gnome.org/show_bug.cgi?id=685877) element.
