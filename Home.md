@@ -11,7 +11,7 @@ stb-tester: Automated User Interface Testing for Set-Top Boxes & Smart TVs.
 * [[Example script: Double carousel navigation]]
 * [[Image-matching parameters]]
 * [OCR tips](https://github.com/drothlis/stb-tester/blob/master/docs/ocr.md)
-* Test failures vs. errors, and preconditions
+* [[Test failures vs. errors, and preconditions]]
 * Unix Shell tutorial
 * Using Jenkins for test scheduling & reporting
 * Video-capture hardware for DIY stb-tester rigs
