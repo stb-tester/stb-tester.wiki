@@ -22,8 +22,7 @@ screen, and the *selected* image to know that it has reached the player. [Watch
 it in action here](https://vimeo.com/53212708).
 
 The implementation of `find_player` follows, with error-handling and support
-for multiple pages removed for simplicity (or see the [full implementation](
-players.py)).
+for multiple pages removed for simplicity.
 
 Note that "any-player-selected.png" is an image of the blue selection, cropped
 such that it will match any player: <img src="images/find-player/any-player-selected.png">
