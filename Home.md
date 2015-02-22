@@ -1,4 +1,4 @@
-stb-tester: Automated User Interface Testing for Set-Top Boxes & Smart TVs.
+**stb-tester: Automated User Interface Testing for Set-Top Boxes & Smart TVs.**
 
 * [stbt(1) man page](https://github.com/drothlis/stb-tester/blob/master/README.rst)
 * [Release notes](https://github.com/drothlis/stb-tester/blob/master/docs/release-notes.md)
@@ -18,3 +18,13 @@ stb-tester: Automated User Interface Testing for Set-Top Boxes & Smart TVs.
 * [[Infrared hardware for DIY stb-tester rigs]]
 * [[How to configure LIRC]]
 * [[How to use multiple LIRC infra-red transceivers]]
+
+Talks:
+
+* [Introduction to GStreamer and stb-tester](http://www.youtube.com/watch?v=Fdn2LxxM7wA#t=1m2s)
+  at the 2013 Google Test Automation Conference, New York.
+* [Automated set-top box testing with GStreamer](http://gstconf.ubicast.tv/videos/automated-set-top-box-testing-with-gstreamer/) at the 2013 GStreamer conference, Edinburgh.
+
+Mailing list for help, design discussions, and announcements:
+
+* stb-tester@googlegroups.com ([Archive](http://groups.google.com/group/stb-tester))
