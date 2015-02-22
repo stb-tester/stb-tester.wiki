@@ -14,8 +14,8 @@ This script navigates to the BBC iPlayer, then to the 4oD and Demand5 players:
     find_player("images/Demand5-selected.png",
                 "images/Demand5-unselected.png")
 
-(iPlayer-selected.png: <img src="images/iPlayer-selected.png">  
-iPlayer-unselected.png: <img src="images/iPlayer-unselected.png">)
+(iPlayer-selected.png: <img src="images/find-player/iPlayer-selected.png">  
+iPlayer-unselected.png: <img src="images/find-player/iPlayer-unselected.png">)
 
 `find_player` uses the *unselected* image to find the player's location on the
 screen, and the *selected* image to know that it has reached the player. [Watch
@@ -24,6 +24,9 @@ it in action here](https://vimeo.com/53212708).
 The implementation of `find_player` follows, with error-handling and support
 for multiple pages removed for simplicity (or see the [full implementation](
 players.py)).
+
+Note that "any-player-selected.png" is an image of the blue selection, cropped
+such that it will match any player: <img src="images/find-player/any-player-selected.png">
 
     import time
     import stbt
