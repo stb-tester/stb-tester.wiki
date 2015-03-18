@@ -8,6 +8,7 @@
 
 * [[Introducing stb-tester]]
 * [[Getting started with stb-tester]]
+* [[stbt batch: Stb-tester's bulk test running and reporting tool]]
 * [[Example script: Double carousel navigation]]
 * [[Image-matching parameters]]
 * [OCR tips](https://github.com/drothlis/stb-tester/blob/master/docs/ocr.md)
