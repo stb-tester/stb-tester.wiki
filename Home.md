@@ -28,7 +28,7 @@ Talks:
 
 Source:
 
-* [stb-tester on github](..)
+* [stb-tester on github](https://github.com/stb-tester/stb-tester)
 
 Mailing list for help, design discussions, and announcements:
 
