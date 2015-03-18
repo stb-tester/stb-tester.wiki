@@ -26,6 +26,10 @@ Talks:
   at the 2013 Google Test Automation Conference, New York.
 * [Automated set-top box testing with GStreamer](http://gstconf.ubicast.tv/videos/automated-set-top-box-testing-with-gstreamer/) at the 2013 GStreamer conference, Edinburgh.
 
+Source:
+
+* [stb-tester on github](..)
+
 Mailing list for help, design discussions, and announcements:
 
 * stb-tester@googlegroups.com ([Archive](http://groups.google.com/group/stb-tester))
