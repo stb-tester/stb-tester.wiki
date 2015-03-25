@@ -1,6 +1,7 @@
 **stb-tester: Automated User Interface Testing for Set-Top Boxes & Smart TVs.**
 
 * [stbt(1) man page](https://github.com/drothlis/stb-tester/blob/master/README.rst)
+* [stbt Python API](http://stb-tester.com/stb-tester-one/rev2015.1/python-api)
 * [Release notes](https://github.com/drothlis/stb-tester/blob/master/docs/release-notes.md)
 * [Backwards compatibility notes](https://github.com/drothlis/stb-tester/blob/master/docs/backwards-compatibility.md)
 
