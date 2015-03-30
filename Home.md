@@ -13,12 +13,18 @@ For commercial support and turn-key test automation appliances see
 <!-- this comment is necessary to get the right separation between the two lists -->
 
 * [[Introducing stb-tester]]
-* [[Getting started with stb-tester]]
 * [[stbt batch: Stb-tester's bulk test running and reporting tool]]
+* [[Unix Shell tutorial]]
+
+Writing test scripts:
+
 * [[Example script: Double carousel navigation]]
 * [[Image-matching parameters]]
 * [OCR tips](https://github.com/drothlis/stb-tester/blob/master/docs/ocr.md)
-* [[Unix Shell tutorial]]
+
+Rig set-up:
+
+* [[Getting started with stb-tester]]
 * [[Using Jenkins for test scheduling & reporting]]
 * [[Video-capture hardware for DIY stb-tester rigs]]
 * [[Infrared hardware for DIY stb-tester rigs]]
