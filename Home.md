@@ -1,5 +1,10 @@
 **stb-tester: Automated User Interface Testing for Set-Top Boxes & Smart TVs.**
 
+Welcome to the wiki for the stb-tester open-source project.
+
+For commercial support and turn-key test automation appliances see
+[Stb-tester.com](http://stb-tester.com).
+
 * [stbt(1) man page](https://github.com/drothlis/stb-tester/blob/master/README.rst)
 * [stbt Python API](http://stb-tester.com/stb-tester-one/rev2015.1/python-api)
 * [Release notes](https://github.com/drothlis/stb-tester/blob/master/docs/release-notes.md)
