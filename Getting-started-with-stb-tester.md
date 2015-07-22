@@ -370,7 +370,7 @@ of lines of output).
 [Video-capture hardware for DIY stb-tester rigs]: http://stb-tester.com/video-capture.html
 [Appendix: Gstreamer primer]: #appendix-gstreamer-primer
 [LIRC]: http://www.lirc.org
-[RedRat irNetBox]: http://www.redrat.co.uk/products/irnetbox.html
+[RedRat irNetBox]: http://www.redrat.co.uk/products/#irnetbox
 [Infrared hardware for DIY stb-tester rigs]: http://stb-tester.com/infrared.html
 ["control" in the stbt(1) man page]: https://github.com/drothlis/stb-tester/blob/master/README.rst#global-options
 [GStreamer]: http://gstreamer.freedesktop.org
