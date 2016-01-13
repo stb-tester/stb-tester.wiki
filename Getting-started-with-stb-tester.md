@@ -29,7 +29,7 @@ We provide pre-built packages for Ubuntu 14.04, 15.04 and 15.10 via an Ubuntu [P
 
 We provide pre-built packages for Fedora 21, 22, 23, and rawhide, via Fedora's [Copr] build service.
 
-Our support for Fedora is limited to building the Fedora packages and running the unit tests against on the latest Fedora release (23).
+Our support for Fedora is limited to building the RPM packages and running the unit tests against the latest Fedora release (23).
 
 * Enable stb-tester's Copr repository:
 
@@ -52,10 +52,10 @@ Virtual Machine (VM). Check out the stb-tester source code from [github] and
 follow the instructions under [extra/vm/].
 
 However, we have found the VM solution to be quite problematic when it comes
-to the hardware support (video-capture and infrared hardware).
-For a smoother experience (and with commercial support!) consider buying an
-[stb-tester ONE] appliance; all you'll need to install on your OS X or Windows
-PC is a web browser, your favourite IDE, and git.
+to hardware support (video-capture and infrared hardware).
+For a smoother experience consider buying an [stb-tester ONE] appliance;
+all you'll need to install on your OS X or Windows PC is a web browser,
+your favourite IDE, and git.
 
 ### Upgrading from versions older than 0.19
 
