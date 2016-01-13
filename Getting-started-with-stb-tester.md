@@ -4,35 +4,11 @@ and of your system's package manager, and that you have read
 
 ## Install stb-tester
 
-### On Fedora
-
-Stb-tester supports Fedora 19 and 20.
-
-Pre-built packages are provided via Fedora's [Copr] build service.
-
-* Add the appropriate Copr repository. For Fedora 20:
-
-        sudo wget -O /etc/yum.repos.d/stb-tester.repo \
-            https://copr.fedoraproject.org/coprs/stbt/stb-tester/repo/fedora-20-i386/
-
-    or for Fedora 19:
-
-        sudo wget -O /etc/yum.repos.d/stb-tester.repo \
-            https://copr.fedoraproject.org/coprs/stbt/stb-tester/repo/fedora-19-i386/
-
-* Install stb-tester:
-
-        sudo yum install stb-tester
-
-* When a new stb-tester version is released, run this to upgrade:
-
-        sudo yum update stb-tester
+We recommend Ubuntu 14.04.
 
 ### On Ubuntu
 
-Stb-tester supports Ubuntu 13.10 and 14.04.
-
-Pre-built packages are provided via an Ubuntu [Personal Package Archive (PPA)].
+We provide pre-built packages for Ubuntu 14.04, 15.04 and 15.10 via an Ubuntu [Personal Package Archive (PPA)].
 
 * Add the PPA:
 
@@ -49,11 +25,37 @@ Pre-built packages are provided via an Ubuntu [Personal Package Archive (PPA)].
         sudo apt-get update
         sudo apt-get upgrade stb-tester
 
+### On Fedora
+
+We provide pre-built packages for Fedora 21, 22, 23, and rawhide, via Fedora's [Copr] build service.
+
+Our support for Fedora is limited to building the Fedora packages and running the unit tests against on the latest Fedora release (23).
+
+* Enable stb-tester's Copr repository:
+
+        sudo dnf copr enable stbt/stb-tester
+
+    you need to have dnf-plugins-core installed.
+
+* Install stb-tester:
+
+        sudo dnf install stb-tester
+
+* When a new stb-tester version is released, run this to upgrade:
+
+        sudo dnf update stb-tester
+
 ### On Windows or Mac OS X
 
 On OS X or Windows, your best option is to run stb-tester inside a Linux
 Virtual Machine (VM). Check out the stb-tester source code from [github] and
 follow the instructions under [extra/vm/].
+
+However, we have found the VM solution to be quite problematic when it comes
+to the hardware support (video-capture and infrared hardware).
+For a smoother experience (and with commercial support!) consider buying an
+[stb-tester ONE] appliance; all you'll need to install on your OS X or Windows
+PC is a web browser, your favourite IDE, and git.
 
 ### Upgrading from versions older than 0.19
 
@@ -363,6 +365,7 @@ of lines of output).
 [stb-tester 0.19 release notes]: http://stb-tester.com/release-notes.html#0.19
 [github]: https://github.com/drothlis/stb-tester
 [extra/vm/]: https://github.com/drothlis/stb-tester/tree/master/extra/vm
+[stb-tester ONE]: https://stb-tester.com/products
 ["Options" in the stbt(1) man page]: https://github.com/drothlis/stb-tester/blob/master/README.rst#options
 ["Test script format" in the stbt(1) man page]: https://github.com/drothlis/stb-tester/blob/master/README.rst#test-script-format
 [Unix Shell tutorial]: http://stb-tester.com/shell.html
