@@ -7,8 +7,8 @@
 | [Amazon Fire TV]       | Bluetooth, USB (Maybe try https://flirc.tv/more/flirc-usb with lirc), [adb] (https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb-over-network). |
 | [Now TV]            | lirc                                                         |
 | [Roku]              | lirc ([roku.lircd.conf]) or HTTP with control=roku:<hostname> |
-| Freesat STB (humax) | ?                                                            |
-| Freeviewplay STB (Humax) | ? |
+| Freesat STB (humax) | lirc?                                                            |
+| Freeviewplay STB (Humax) | lirc? |
 | YouView (Humax) | lirc |
 | YouView/Sony Android TV | lirc |
 | Samsung TV | lirc or TCP with samsung:<hostname> |
