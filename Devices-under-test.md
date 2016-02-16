@@ -19,7 +19,7 @@
 [Playstation 3]: https://www.playstation.com/en-gb/explore/ps3/
 [Playstation 4]: https://www.playstation.com/en-gb/explore/ps4/
 [Amazon Fire TV]: http://www.amazon.com/Amazon-DV83YW-Fire-TV/dp/B00U3FPN4U
-[Now TV]:
+[Now TV]: http://www.nowtv.com/box
 [roku.lircd.conf]: https://github.com/stb-tester/stb-tester-test-pack/blob/427da99/config/remote-control/roku.lircd.conf
 
 [ONE FOR ALL Smart Control PS3]: http://www.oneforall.co.uk/urc7965-smartcontrol-ps3.html
