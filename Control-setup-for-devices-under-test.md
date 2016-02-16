@@ -9,7 +9,7 @@
 | [Roku]              | lirc ([roku.lircd.conf]) or HTTP with control=roku:<hostname> |
 | Freesat STB (humax) | lirc?                                                            |
 | Freeviewplay STB (Humax) | lirc? |
-| YouView (Humax) | lirc |
+| [YouView (Humax)] | lirc |
 | YouView/Sony Android TV | lirc |
 | Samsung TV | lirc or TCP with samsung:<hostname> |
 | Windows 10 | ? Maybe Windows has something like uinput? |
@@ -21,6 +21,7 @@
 [Amazon Fire TV]: http://www.amazon.com/Amazon-DV83YW-Fire-TV/dp/B00U3FPN4U
 [Now TV]: http://www.nowtv.com/box
 [Roku]: https://www.roku.com/en-gb/
+[YouView (Humax)]: http://www.humaxdigital.com/uk/products/product.php?gid=550
 
 [roku.lircd.conf]: https://github.com/stb-tester/stb-tester-test-pack/blob/427da99/config/remote-control/roku.lircd.conf
 
