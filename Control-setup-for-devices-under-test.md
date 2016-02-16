@@ -1,7 +1,7 @@
 | Device              | Remote                                                       |
 |---------------------|--------------------------------------------------------------|
 | [XBox 360]          | lirc http://lirc.sourceforge.net/remotes/microsoft/Xbox360   | 
-| [XBox ONE]          | IR via lirc http://forum.kodi.tv/showthread.php?tid=190487   | 
+| [XBox ONE]          | lirc http://forum.kodi.tv/showthread.php?tid=190487   | 
 | [Playstation 3]     | Bluetooth, can use [ONE FOR ALL Smart Control PS3] with lirc |
 | [Playstation 4]     | Bluetooth, try [GIMX]?                                       |
 | [Amazon Fire TV]       | Bluetooth, USB (Maybe try https://flirc.tv/more/flirc-usb with lirc), [adb] (https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb-over-network). |
