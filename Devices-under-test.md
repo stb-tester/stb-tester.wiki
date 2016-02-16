@@ -1,3 +1,4 @@
+| Device              | Remote                                                       |
 |---------------------|--------------------------------------------------------------|
 | [XBox 360]          | lirc http://lirc.sourceforge.net/remotes/microsoft/Xbox360   | 
 | [XBox ONE]          | IR via lirc http://forum.kodi.tv/showthread.php?tid=190487   | 
