@@ -30,6 +30,7 @@ Rig set-up:
 * [[Infrared hardware for DIY stb-tester rigs]]
 * [[How to configure LIRC]]
 * [[How to use multiple LIRC infra-red transceivers]]
+* [[Devices under test]]
 
 Talks:
 
