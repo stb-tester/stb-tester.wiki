@@ -4,7 +4,7 @@
 | [XBox ONE]          | IR via lirc http://forum.kodi.tv/showthread.php?tid=190487   | 
 | [Playstation 3]     | Bluetooth, can use [ONE FOR ALL Smart Control PS3] with lirc |
 | [Playstation 4]     | Bluetooth, try [GIMX]?                                       |
-| [Amazon Fire]       | Bluetooth, USB (Maybe try https://flirc.tv/more/flirc-usb with lirc), [adb] (https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb-over-network). |
+| [Amazon Fire TV]       | Bluetooth, USB (Maybe try https://flirc.tv/more/flirc-usb with lirc), [adb] (https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb-over-network). |
 | [Now TV]            | lirc                                                         |
 | [Roku]              | lirc ([roku.lircd.conf]) or HTTP with control=roku:<hostname> |
 | Freesat STB (humax) | ?                                                            |
@@ -20,6 +20,8 @@
 [Playstation 4]: https://www.playstation.com/en-gb/explore/ps4/
 [Amazon Fire TV]: http://www.amazon.com/Amazon-DV83YW-Fire-TV/dp/B00U3FPN4U
 [Now TV]: http://www.nowtv.com/box
+[Roku]: https://www.roku.com/en-gb/
+
 [roku.lircd.conf]: https://github.com/stb-tester/stb-tester-test-pack/blob/427da99/config/remote-control/roku.lircd.conf
 
 [ONE FOR ALL Smart Control PS3]: http://www.oneforall.co.uk/urc7965-smartcontrol-ps3.html
