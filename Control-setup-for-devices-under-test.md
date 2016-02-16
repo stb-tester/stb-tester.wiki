@@ -6,12 +6,12 @@
 | [Playstation 4]     | Bluetooth, try [GIMX]?                                       |
 | [Amazon Fire TV]       | Bluetooth, USB (Maybe try https://flirc.tv/more/flirc-usb with lirc), [adb] (https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb-over-network). |
 | [Now TV]            | lirc                                                         |
-| [Roku]              | lirc ([roku.lircd.conf]) or HTTP with control=roku:<hostname> |
+| [Roku]              | lirc ([roku.lircd.conf]) or HTTP with `control=roku:<hostname>` |
 | Freesat STB (humax) | lirc?                                                            |
 | Freeviewplay STB (Humax) | lirc? |
 | [YouView (Humax)] | lirc |
 | YouView/Sony Android TV | lirc |
-| Samsung TV | lirc or TCP with samsung:<hostname> |
+| Samsung TV | lirc or TCP with `control=samsung:<hostname>` |
 | Windows 10 | ? Maybe Windows has something like uinput? |
 
 [XBox 360]: http://www.xbox.com/en-GB/xbox-360
