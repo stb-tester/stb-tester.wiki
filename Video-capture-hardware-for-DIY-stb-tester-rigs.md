@@ -1,7 +1,7 @@
 Experience reports of video-capture hardware used with
-stb-tester. (If you have worked with hardware not on
-this list, please [send us](mailto:stb-tester@googlegroups.com) details and we
-will add them to this list.)
+stb-tester. If you have worked with hardware not on
+this list, please edit this wiki page or post the details
+to the [mailing list](mailto:stb-tester@googlegroups.com).
 
 Blackmagic Intensity Pro
 ------------------------
