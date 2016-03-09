@@ -80,9 +80,8 @@ Hauppauge HD PVR
 ----------------
 
 The [Hauppauge HD PVR](http://www.hauppauge.com/site/products/data_hdpvr.html)
-is an inexpensive external USB video-capture device. We recommend the HD PVR
-for evaluating stb-tester and for writing test scripts, but not for extended
-soak testing.
+is an inexpensive external USB video-capture device. We don't recommend the HD
+PVR.
 
 **In:** HD Component; Composite; S-Video. **Out:** H.264 MPEG-TS over USB.
 
@@ -110,9 +109,7 @@ Use *v4l2-ctl --list-inputs* and *--set-input* to select the HD PVR's
 component, composite or s-video input. (*v4l2-ctl* is from the *v4l-utils*
 package.)
 
-**Stability:** The HD PVR works well as the capture device for a developer
-writing tests with *stbt record*. But for *running* tests continuously in an
-automated test rig, the HD PVR is quite unreliable: Within hours it locks up
+**Stability:** The HD PVR is quite unreliable: Within hours it locks up
 and stops providing video. You have to power-cycle the device before you can
 use it again. Before the permanent lock-up, the HD PVR also suffers from
 transient failures which will affect the results of your test scripts.
