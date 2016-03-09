@@ -1,7 +1,6 @@
-Experience reports of infrared hardware used with stb-tester. (If you have
-worked with hardware not on this list, please
-[send us](mailto:stb-tester@googlegroups.com) details and we will add it to
-this list.)
+Experience reports of infrared hardware used with stb-tester.  
+If you have worked with hardware not on this list, please edit this wiki page
+or post the details to the [mailing list](mailto:stb-tester@googlegroups.com).
 
 RedRat3-II
 ----------
