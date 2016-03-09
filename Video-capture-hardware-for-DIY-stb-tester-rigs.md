@@ -38,8 +38,8 @@ the cards tends to lock up within 24 hours (it won't deliver video until you
 reboot the PC) or worse, crash the PC.
 
 Your Linux kernel version has to match exactly the manufacturer's recommended
-kernel, which is ancient. Otherwise we would get random memory corruption (of
-other processes' memory!).
+kernel, which is ancient. Otherwise we saw the Blackmagic driver causing random
+memory corruption (of other processes' memory!).
 
 Teradek VidiU
 -------------
