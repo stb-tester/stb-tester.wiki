@@ -37,9 +37,12 @@ more under continuous usage. But when we use more than one card per PC one of
 the cards tends to lock up within 24 hours (it won't deliver video until you
 reboot the PC) or worse, crash the PC.
 
-Your Linux kernel version has to match exactly the manufacturer's recommended
-kernel, which is ancient. Otherwise we saw the Blackmagic driver causing random
-memory corruption (of other processes' memory!).
+**Problems:**
+
+* Instability with more than 1 card per PC.
+* Your Linux kernel version has to match exactly the manufacturer's recommended
+  kernel, which is ancient. Otherwise we saw the Blackmagic driver causing
+  random memory corruption (of other processes' memory!).
 
 Teradek VidiU
 -------------
@@ -67,14 +70,18 @@ ready-to-use Ubuntu configuration with an RTMP server already configured see
     source_pipeline = rtmpsrc location=rtmp://localhost/live/stream-name\ live=1
 
 **Stability:** The VidiU has been rock-solid in our testing so far, with weeks
-at a time of continuous usage. The VidiU's H.264 encoder does stop when the
-input resolution changes (for example when rebooting the system-under-test, the
-manufacturer's splash screen is likely to be a different resolution), and it
-takes the VidiU 20 seconds to recover and start streaming again; this
-[doesn't play nicely](https://github.com/drothlis/stb-tester/pull/214) with
-stb-tester's record-a-video-of-each-testrun functionality, so you won't be able
-to use `stbt batch run` if the system-under-test's resolution will change
-during a single testrun.
+at a time of continuous usage.
+
+**Problems:**
+
+* Lossy capture.
+* The VidiU's H.264 encoder stops on any mode change (for example when the
+  resolution changes or the device-under-test reboots), and it takes the VidiU
+  20 seconds to recover and start streaming again; this
+  [doesn't play nicely](https://github.com/drothlis/stb-tester/pull/214) with
+  stb-tester's record-a-video-of-each-testrun functionality, so you won't be
+  able to use `stbt batch run` if the system-under-test's resolution will
+  change during a single testcase.
 
 Hauppauge HD PVR
 ----------------
@@ -114,6 +121,11 @@ and stops providing video. You have to power-cycle the device before you can
 use it again. Before the permanent lock-up, the HD PVR also suffers from
 transient failures which will affect the results of your test scripts.
 
+**Problems:**
+
+* Lossy capture.
+* Extremely unstable.
+
 ViewCast Osprey 820e
 --------------------
 
@@ -140,12 +152,11 @@ strong enough to make stb-tester's image matching fail.
 Standard Definition
 -------------------
 
-I know of organisations successfully using
+Users have reported using
 [BT878](http://www.linuxtv.org/wiki/index.php/Brooktree_Bt878) and
 [EasyCap](http://www.linuxtv.org/wiki/index.php/Easycap) video-capture hardware
 with stb-tester. Noise in analog signals can be overcome by tweaking
-stb-tester's
-[[image-matching parameters]].
+stb-tester's [[image-matching parameters]].
 
 Software capture
 ----------------
