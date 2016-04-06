@@ -2,9 +2,9 @@ Since **stb-tester** 0.13, the previously hard-coded parameters for stbt's
 image processing algorithm have been exposed to allow the user to customise
 them either via a global configuration or on a per-match basis (see the
 documentation for
-[wait_for_match](https://github.com/drothlis/stb-tester/blob/master/README.rst#wait_for_match)
+[match](https://stb-tester.com/manual/python-api#stbt.match)
 and
-[MatchParameters](https://github.com/drothlis/stb-tester/blob/master/README.rst#MatchParameters)).
+[MatchParameters](https://stb-tester.com/manual/python-api#stbt.MatchParameters)).
 This article will attempt to explain the effects of the various parameters and
 why you might want to change them.
 
@@ -126,7 +126,7 @@ source_matchtemplate.png: ![](images/match-parameters/false-source_matchtemplate
 The darkest spot in **source_matchtemplate.png** indicates a likely
 match in the center-left area of the source image. Note that the
 *first_pass_result* (see the documentation for
-[MatchResult](https://github.com/drothlis/stb-tester/blob/master/README.rst#MatchResult)) is 0.83 for this match, which is
+[MatchResult](https://stb-tester.com/manual/python-api#stbt.MatchResult)) is 0.83 for this match, which is
 just above the default *match_threshold* of 0.80, whereas the previous
 example gave a strong *first_pass_result* of 0.95.
 
