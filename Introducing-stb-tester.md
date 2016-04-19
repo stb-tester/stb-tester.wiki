@@ -94,9 +94,10 @@ Or integrate stb-tester with your build system to run regression tests on every
 commit. Even before your release has reached the test team, it has passed a
 very high bar!
 
-stb-tester was initially developed at [YouView TV](http://www.youview.com), and
+Stb-tester was initially developed at [YouView TV](http://www.youview.com) and
+is now maintained by [Stb-tester.com Ltd](https://stb-tester.com). Stb-tester
 is released under the [LGPL](http://www.gnu.org/licenses/lgpl-2.1.html). Learn
-more at <http://stb-tester.com>.
+more at <https://stb-tester.com>.
 
 ***
 
