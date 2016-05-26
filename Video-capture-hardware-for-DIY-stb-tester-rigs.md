@@ -44,6 +44,23 @@ reboot the PC) or worse, crash the PC.
   kernel, which is ancient. Otherwise we saw the Blackmagic driver causing
   random memory corruption (of other processes' memory!).
 
+Blackmagic Intensity Pro 4K
+---------------------------
+
+[Blackmagic Intensity Pro 4K](https://www.blackmagicdesign.com/products/intensitypro4k) is an updated version of the [previously](#blackmagic-intensity-pro).
+
+**In:** HDMI (no HDCP); HD Component; Composite; S-Video. **Out:** Raw video
+over PCIe bus.
+
+**Driver:** Closed-source Linux driver. Due to an [issue](https://bugzilla.gnome.org/show_bug.cgi?id=760594) in GStreamer which got fixed in version 1.7.2. As a result, to avoid compiling GStreamer, it is recommended to use Ubuntu 16.04 where GStreamer > 1.7.2 is getting installed through apt-get.
+
+**Cost:** $199
+
+**Configuration:** In contrast to the [previous](#blackmagic-intensity-pro) version, when using the updated version of GStreamer, specifying the input connection and video resolution is __optional__. _device-number_ is still only necessary if you have more than 1 card in the PC.
+
+**Stability:** Can not say anything about the stability yet. No issues so far.
+
+
 Teradek VidiU
 -------------
 
