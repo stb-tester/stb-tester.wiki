@@ -31,7 +31,7 @@ We provide pre-built packages for Ubuntu 14.04 and 16.04 via an Ubuntu
 We provide pre-built packages for Fedora, via Fedora's [Copr] build service.
 
 Our support for Fedora is limited to building the RPM packages and running the
-unit tests against the latest Fedora release (23).
+unit tests against the latest Fedora release.
 
 * Enable stb-tester's Copr repository:
 
