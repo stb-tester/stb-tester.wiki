@@ -8,7 +8,8 @@ We recommend Ubuntu 14.04, 64-bit.
 
 ### On Ubuntu
 
-We provide pre-built packages for Ubuntu 14.04, 15.04 and 15.10 via an Ubuntu [Personal Package Archive (PPA)].
+We provide pre-built packages for Ubuntu 14.04 and 16.04 via an Ubuntu
+[Personal Package Archive (PPA)].
 
 * Add the PPA:
 
@@ -27,9 +28,10 @@ We provide pre-built packages for Ubuntu 14.04, 15.04 and 15.10 via an Ubuntu [P
 
 ### On Fedora
 
-We provide pre-built packages for Fedora 21, 22, 23, and rawhide, via Fedora's [Copr] build service.
+We provide pre-built packages for Fedora, via Fedora's [Copr] build service.
 
-Our support for Fedora is limited to building the RPM packages and running the unit tests against the latest Fedora release (23).
+Our support for Fedora is limited to building the RPM packages and running the
+unit tests against the latest Fedora release (23).
 
 * Enable stb-tester's Copr repository:
 
