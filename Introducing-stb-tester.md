@@ -91,9 +91,10 @@ commit. Even before your release has reached the test team, it has passed a
 very high bar!
 
 Stb-tester was initially developed at [YouView TV](http://www.youview.com) and
-is now maintained by [Stb-tester.com Ltd](https://stb-tester.com). Stb-tester
-is released under the [LGPL](http://www.gnu.org/licenses/lgpl-2.1.html). Learn
-more at <https://stb-tester.com>.
+is now maintained by the same authors at
+[Stb-tester.com Ltd](https://stb-tester.com). Stb-tester is released under the
+[LGPL](http://www.gnu.org/licenses/lgpl-2.1.html). Learn more at
+<https://stb-tester.com>.
 
 ***
 
