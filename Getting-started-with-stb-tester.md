@@ -4,7 +4,7 @@ and of your system's package manager, and that you have read
 
 ## Install stb-tester
 
-We recommend Ubuntu 14.04, 64-bit.
+We officially support Ubuntu 14.04, 64-bit.
 
 ### On Ubuntu
 
