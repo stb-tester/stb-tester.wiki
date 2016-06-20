@@ -46,9 +46,7 @@ smoothness[3]).
 To control the set-top box stb-tester supports hardware infra-red emitters via
 [LIRC](http://www.lirc.org) (Linux Infrared Remote Control), and the
 network-controlled RedRat
-[irNetBox](http://www.redrat.co.uk/products/irnetbox.html). We have also
-written a custom TCP-based "virtual remote" for controlling set-top boxes
-instrumented with the corresponding listener[4].
+[irNetBox](http://www.redrat.co.uk/products/irnetbox.html).
 
 The test scripts are plain python
 ---------------------------------
@@ -72,13 +70,13 @@ your *preconditions* module.
 
 Do you want to trigger a power failure from your test scripts? Buy a
 network-controlled power supply and write a python library wrapping its HTTP
-API[5].
+API[4].
 
 Take control of your test infrastructure
 ----------------------------------------
 
 The interface to *stbt run* is very simple and Unixy: Run it as a sub-process
-from your own test scheduler[6], then collect the exit status and logs
+from your own test scheduler[5], then collect the exit status and logs
 to be processed by your own reporting infrastructure.
 
 Your integration test team can run their test scripts as black box tests, using
@@ -110,8 +108,7 @@ element; we have written a
 [DirectFB source](https://bugzilla.gnome.org/show_bug.cgi?id=685877).
 3. We haven't implemented the infrastructure for test scripts to easily measure
 animation smoothness, just yet.
-4. We haven't open-sourced our virtual remote, but plan to do so after
-re-writing it to use the [LIRC](http://www.lirc.org) protocol.
-5. See [stbt power](
+4. See [stbt power](
 https://github.com/drothlis/stb-tester/blob/master/stbt-power).
-6. "Test scheduler" sounds fancy but it can be a simple shell script.
+5. "Test scheduler" sounds fancy but it can be a simple shell script, or a
+Jenkins job.
