@@ -49,7 +49,10 @@ unit tests against the latest Fedora release (23).
 
 ### On Windows or Mac OS X
 
-On OS X or Windows, your best option is to run stb-tester inside a Linux
+If you don't need video-capture capabilities (for example, if you just want to
+develop testcases to be run on an stb-tester ONE) see [stbt-docker].
+
+Otherwise, your best option is to run stb-tester inside a Linux
 Virtual Machine (VM). Check out the stb-tester source code from [github] and
 follow the instructions under [extra/vm/].
 
@@ -364,6 +367,7 @@ of lines of output).
 [Introducing stb-tester]: http://stb-tester.com/introduction.html
 [Copr]: https://copr.fedoraproject.org/coprs/stbt/stb-tester/
 [Personal Package Archive (PPA)]: https://launchpad.net/~stb-tester/+archive/stb-tester
+[stbt-docker]: https://github.com/stb-tester/stbt-docker
 [stb-tester 0.19 release notes]: http://stb-tester.com/release-notes.html#0.19
 [github]: https://github.com/drothlis/stb-tester
 [extra/vm/]: https://github.com/drothlis/stb-tester/tree/master/extra/vm
