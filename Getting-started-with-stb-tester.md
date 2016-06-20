@@ -62,10 +62,6 @@ For a smoother experience consider buying an [stb-tester ONE] appliance;
 all you'll need to install on your OS X or Windows PC is a web browser,
 your favourite IDE, and git.
 
-### Upgrading from versions older than 0.19
-
-See the upgrade instructions in the [stb-tester 0.19 release notes].
-
 ## Set up the stb-tester configuration file
 
 Create the file **~/.config/stbt/stbt.conf** (where "~" means your home
@@ -368,7 +364,6 @@ of lines of output).
 [Copr]: https://copr.fedoraproject.org/coprs/stbt/stb-tester/
 [Personal Package Archive (PPA)]: https://launchpad.net/~stb-tester/+archive/stb-tester
 [stbt-docker]: https://github.com/stb-tester/stbt-docker
-[stb-tester 0.19 release notes]: http://stb-tester.com/release-notes.html#0.19
 [github]: https://github.com/drothlis/stb-tester
 [extra/vm/]: https://github.com/drothlis/stb-tester/tree/master/extra/vm
 [stb-tester ONE]: https://stb-tester.com/products
