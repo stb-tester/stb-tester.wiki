@@ -82,11 +82,9 @@ to be processed by your own reporting infrastructure.
 Your integration test team can run their test scripts as black box tests, using
 video-capture devices and infra-red emitters.
 
-Your UI team can run (a subset of?) the very same tests, with zero hardware
-costs, against a VM running the set-top box software: Use a GStreamer X11
-source element for video input, and a TCP-based "virtual remote" to drive the
-set-top box VM. This is quite a powerful tool to have on every developer's
-desk!
+Your UI team can run (a subset of) the very same tests, with zero hardware
+costs, against a VM running the set-top box software, using *stbt virtual-stb*
+which captures video from any X11 window.
 
 Or integrate stb-tester with your build system to run regression tests on every
 commit. Even before your release has reached the test team, it has passed a
