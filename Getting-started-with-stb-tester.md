@@ -364,11 +364,11 @@ of lines of output).
 [Copr]: https://copr.fedoraproject.org/coprs/stbt/stb-tester/
 [Personal Package Archive (PPA)]: https://launchpad.net/~stb-tester/+archive/stb-tester
 [stbt-docker]: https://github.com/stb-tester/stbt-docker
-[github]: https://github.com/drothlis/stb-tester
-[extra/vm/]: https://github.com/drothlis/stb-tester/tree/master/extra/vm
+[github]: https://github.com/stb-tester/stb-tester
+[extra/vm/]: https://github.com/stb-tester/stb-tester/tree/master/extra/vm
 [stb-tester ONE]: https://stb-tester.com/products
-["Options" in the stbt(1) man page]: https://github.com/drothlis/stb-tester/blob/master/README.rst#options
-["Test script format" in the stbt(1) man page]: https://github.com/drothlis/stb-tester/blob/master/README.rst#test-script-format
+["Options" in the stbt(1) man page]: https://github.com/stb-tester/stb-tester/blob/master/docs/stbt.1.rst#options
+["Test script format" in the stbt(1) man page]: https://github.com/stb-tester/stb-tester/blob/master/docs/stbt.1.rst#test-script-format
 [Unix Shell tutorial]: http://stb-tester.com/shell.html
 [stbt batch: Stb-tester’s bulk test running & reporting tool]: http://stb-tester.com/runner.html
 [Video-capture hardware for DIY stb-tester rigs]: http://stb-tester.com/video-capture.html
@@ -376,7 +376,7 @@ of lines of output).
 [LIRC]: http://www.lirc.org
 [RedRat irNetBox]: http://www.redrat.co.uk/products/#irnetbox
 [Infrared hardware for DIY stb-tester rigs]: http://stb-tester.com/infrared.html
-["control" in the stbt(1) man page]: https://github.com/drothlis/stb-tester/blob/master/README.rst#global-options
+["control" in the stbt(1) man page]: https://github.com/stb-tester/stb-tester/blob/master/docs/stbt.1.rst#global-options
 [GStreamer]: http://gstreamer.freedesktop.org
 [Hauppauge HD PVR]: http://www.hauppauge.com/site/products/data_hdpvr.html
 [RPM Fusion free]: http://rpmfusion.org/Configuration

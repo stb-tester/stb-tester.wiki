@@ -135,8 +135,8 @@ Footnotes
 
 [LIRC]: http://www.lirc.org
 [irsend(1)]: http://www.lirc.org/html/irsend.html
-[stbt.conf]: https://github.com/drothlis/stb-tester/blob/master/README.rst#configuration
-[Options]: https://github.com/drothlis/stb-tester/blob/master/README.rst#options
+[stbt.conf]: https://github.com/stb-tester/stb-tester/blob/master/docs/stbt.1.rst#configuration
+[Options]: https://github.com/stb-tester/stb-tester/blob/master/docs/stbt.1.rst#options
 [RedRat3-II]: http://www.redrat.co.uk/products/
 [udev(7)]: http://linux.die.net/man/7/udev
 [udev(8)]: http://linux.die.net/man/8/udev

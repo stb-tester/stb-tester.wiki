@@ -83,7 +83,7 @@ configure stb-tester to use LIRC (see [[How to configure LIRC]]).
 [LIRC instructions]: http://www.redrat.co.uk/software/linux/RR-LIRC.html
 [RedRat irNetBox]: http://www.redrat.co.uk/products/irnetbox.html
 [Signal Database utility]: http://www.redrat.co.uk/software/SignalDBUtil/index.html
-[stb-tester config file]: https://github.com/drothlis/stb-tester/blob/master/README.rst#configuration
-[irnetbox-proxy]: https://github.com/drothlis/stb-tester/blob/master/irnetbox-proxy
+[stb-tester config file]: https://github.com/stb-tester/stb-tester/blob/master/docs/stbt.1.rst#configuration
+[irnetbox-proxy]: https://github.com/stb-tester/stb-tester/blob/master/irnetbox-proxy
 [IguanaWorks USB IR Transceiver]: http://iguanaworks.net/products/usb-ir-transceiver/
 [IguanaWorks's instructions]: http://iguanaworks.net/projects/IguanaIR/wiki/GettingStarted

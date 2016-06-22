@@ -108,6 +108,6 @@ element; we have written a
 3. We haven't implemented the infrastructure for test scripts to easily measure
 animation smoothness, just yet.
 4. See [stbt power](
-https://github.com/drothlis/stb-tester/blob/master/stbt-power).
+https://github.com/stb-tester/stb-tester/blob/master/stbt-power).
 5. "Test scheduler" sounds fancy but it can be a simple shell script, or a
 Jenkins job.

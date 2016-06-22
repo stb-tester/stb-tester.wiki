@@ -393,6 +393,6 @@ Footnotes
 
 
 [Jenkins]: http://jenkins-ci.org
-[jenkins-stbt-run]: https://github.com/drothlis/stb-tester/blob/master/extra/jenkins-stbt-run
+[jenkins-stbt-run]: https://github.com/stb-tester/stb-tester/blob/master/extra/jenkins-stbt-run
 [xUnit format]: https://svn.jenkins-ci.org/trunk/hudson/dtkit/dtkit-format/dtkit-junit-model/src/main/resources/com/thalesgroup/dtkit/junit/model/xsd/junit-4.xsd
 [build parameters]: https://wiki.jenkins-ci.org/display/JENKINS/Parameterized+Build

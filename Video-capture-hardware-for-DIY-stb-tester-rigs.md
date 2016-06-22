@@ -98,7 +98,7 @@ GStreamer *rtmpsrc* element. If you're using Fedora you'll have to install
 [RPM Fusion free](http://rpmfusion.org/) repository (on Ubuntu *rtmpsrc* will
 have been installed automatically when you installed stb-tester). For a
 ready-to-use Ubuntu configuration with an RTMP server already configured see
-[stb-tester/extra/vm](https://github.com/drothlis/stb-tester/tree/master/extra/vm).
+[stb-tester/extra/vm](https://github.com/stb-tester/stb-tester/tree/master/extra/vm).
 
     [global]
     source_pipeline = rtmpsrc location=rtmp://localhost/live/stream-name\ live=1
@@ -112,7 +112,7 @@ at a time of continuous usage.
 * The VidiU's H.264 encoder stops on any mode change (for example when the
   resolution changes or the device-under-test reboots), and it takes the VidiU
   20 seconds to recover and start streaming again; this
-  [doesn't play nicely](https://github.com/drothlis/stb-tester/pull/214) with
+  [doesn't play nicely](https://github.com/stb-tester/stb-tester/pull/214) with
   stb-tester's record-a-video-of-each-testrun functionality, so you won't be
   able to use `stbt batch run` if the system-under-test's resolution will
   change during a single testcase.

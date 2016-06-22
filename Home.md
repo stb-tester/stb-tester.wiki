@@ -6,8 +6,8 @@ For commercial support and turn-key test rigs see [Stb-tester.com](https://stb-t
 
 * [stbt(1) man page](https://github.com/stb-tester/stb-tester/blob/master/docs/stbt.1.rst)
 * [stbt Python API](http://stb-tester.com/stb-tester-one/rev2015.1/python-api)
-* [Release notes](https://github.com/drothlis/stb-tester/blob/master/docs/release-notes.md)
-* [Backwards compatibility notes](https://github.com/drothlis/stb-tester/blob/master/docs/backwards-compatibility.md)
+* [Release notes](https://github.com/stb-tester/stb-tester/blob/master/docs/release-notes.md)
+* [Backwards compatibility notes](https://github.com/stb-tester/stb-tester/blob/master/docs/backwards-compatibility.md)
 
 <!-- this comment is necessary to get the right separation between the two lists -->
 
@@ -19,7 +19,7 @@ Writing test scripts:
 
 * [[Example script: Double carousel navigation]]
 * [[Image-matching parameters]]
-* [OCR tips](https://github.com/drothlis/stb-tester/blob/master/docs/ocr.md)
+* [OCR tips](https://github.com/stb-tester/stb-tester/blob/master/docs/ocr.md)
 
 Rig set-up:
 

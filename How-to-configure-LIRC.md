@@ -113,7 +113,7 @@ further details.
 
 [LIRC]: http://www.lirc.org
 [incomplete list]: http://www.lirc.org/html/table.html
-[extra/vm]: https://github.com/drothlis/stb-tester/tree/master/extra/vm
+[extra/vm]: https://github.com/stb-tester/stb-tester/tree/master/extra/vm
 [LIRC database]: http://lirc.sourceforge.net/remotes/
 [irsend manual]: http://www.lirc.org/html/irsend.html
 [irrecord manual]: http://www.lirc.org/html/irrecord.html
@@ -121,5 +121,5 @@ further details.
 [LIRC mailing list]: https://lists.sourceforge.net/lists/listinfo/lirc-list
 [Frequently Asked Questions]: http://www.lirc.org/faq.html
 [archives]: http://sourceforge.net/mailarchive/forum.php?forum_name=lirc-list
-[stb-tester config file]: https://github.com/drothlis/stb-tester/blob/master/README.rst#configuration
-[stbt manual]: https://github.com/drothlis/stb-tester/blob/master/README.rst#additional-options-to-stbt-record
+[stb-tester config file]: https://github.com/stb-tester/stb-tester/blob/master/docs/stbt.1.rst#configuration
+[stbt manual]: https://github.com/stb-tester/stb-tester/blob/master/docs/stbt.1.rst#additional-options-to-stbt-record
