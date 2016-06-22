@@ -19,7 +19,7 @@ Writing test scripts:
 
 * [[Example script: Double carousel navigation]]
 * [[Image-matching parameters]]
-* [OCR tips](https://github.com/stb-tester/stb-tester/blob/master/docs/ocr.md)
+* [[OCR tips]]
 
 Rig set-up:
 
