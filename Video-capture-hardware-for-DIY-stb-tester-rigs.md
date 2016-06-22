@@ -61,22 +61,43 @@ Blackmagic Intensity Pro 4K
 https://www.blackmagicdesign.com/products/intensitypro4k)
 is an updated version of the [Intensity Pro](#blackmagic-intensity-pro).
 
-**In:** HDMI (no HDCP); HD Component; Composite; S-Video. **Out:** Raw video
-over PCIe bus.
+**In:** HDMI (no HDCP); HD Component; Composite; S-Video. 
+**Out:** Raw video over PCIe bus.
 
-**Driver:** Closed-source Linux driver. Due to an
-[issue](https://bugzilla.gnome.org/show_bug.cgi?id=760594) in GStreamer which
-got fixed in version 1.7.2. As a result, to avoid compiling GStreamer, it is
-recommended to use Ubuntu 16.04 which ships GStreamer 1.8.0.
+**Drivers:** 
+* Closed-source Linux driver. 
+* Due to an [issue](https://bugzilla.gnome.org/show_bug.cgi?id=760594) in GStreamer, that
+got fixed in version 1.7.2, the card was barely usable. As a result, to avoid compiling GStreamer, it is
+recommended to use Ubuntu 16.04 LTS which ships with GStreamer 1.8.1.
+* When installing the driver, make sure to run "sudo apt-get install -f" 
+in the final step to fix dependency issues.
+* Use drivers >V10.5.4 as there were a lot of bugs in the previous versions.
 
 **Cost:** $199
 
-**Configuration:** In contrast to the [previous](#blackmagic-intensity-pro)
+**Configuration:**
+* In contrast to the [previous](#blackmagic-intensity-pro)
 version, when using the updated version of GStreamer, specifying the input
 connection and video resolution is __optional__. _device-number_ is still only
 necessary if you have more than 1 card in the PC.
+* Keep in mind that the _decklinksrc_ element was replaced with _decklinkvideosrc_ and 
+_decklinkaudiosrc_ in newer GStreamer versions (>v1.6).
+* With GStreamer >v1.7.2 you can now also use mode sensing (mode=auto) to set 
+the correct video mode automatically. This is really convenient as it allows you to 
+change the device's resolution or hot-swap the connected device on the fly without 
+restarting the GStreamer session.
 
 **Stability:** Can not say anything about the stability yet. No issues so far.
+
+**Problems:**
+* GStreamer 1.8.1 doesn't play well with aRGB video sources (e.g. FireTV, PS4) when 
+setting the mode manually. Use "mode=auto" until the next GStreamer version is available.
+* When using "mode=auto" with GStreamer >v1.7.2, the video output window stays small no
+matter what the actual resolution of your device is. That's because internally, GStreamer 
+starts the with an SD video mode and adapts to the actual video after a couple of frames.
+As a side effect, _stbt batch_' records cropped and/or stretched videos in the HTML reports.
+For more detail and a workaround see [issue #372](https://github.com/stb-tester/stb-tester/issues/372)
+* Some devices, e.g. PlayStation, have the "Deep Colour Output(HDMI)" setting on per default. Make sure to switch it off since the Intensity Pro cards can't handle it.
 
 Teradek VidiU
 -------------
