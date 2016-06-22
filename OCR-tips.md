@@ -91,4 +91,24 @@ this:
 
 **Note:** `tesseract_user_patterns` requires tesseract 3.03 or later.
 
+## Other parameters that might be useful
+
+I haven't tried these, myself. You would set these parameters via
+stbt.ocr's `tesseract_config` parameter.
+
+To use *only* the user-supplied words & patterns, `man tesseract` recommends:
+
+    load_system_dawg     F
+    load_freq_dawg       F
+
+From the FAQ for [How do I recognize only digits?]:
+
+    tessedit_char_whitelist 0123456789
+
+Interesting options from `tesseract --print-parameters`:
+
+    tessedit_parallelize    0       Run in parallel where possible
+
+
+[How do I recognize only digits?]: https://github.com/tesseract-ocr/tesseract/wiki/FAQ#how-do-i-recognize-only-digits
 [patterns]: https://github.com/tesseract-ocr/tesseract/blob/3.03-rc1/dict/trie.h#L190
