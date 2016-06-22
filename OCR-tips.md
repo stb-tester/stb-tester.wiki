@@ -91,4 +91,4 @@ this:
 
 **Note:** `tesseract_user_patterns` requires tesseract 3.03 or later.
 
-[patterns]: https://code.google.com/p/tesseract-ocr/source/browse/trunk/dict/trie.h?r=714#167
+[patterns]: https://github.com/tesseract-ocr/tesseract/blob/3.03-rc1/dict/trie.h#L190
