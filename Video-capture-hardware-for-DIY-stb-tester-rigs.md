@@ -87,9 +87,10 @@ the correct video mode automatically. This is really convenient as it allows you
 change the device's resolution or hot-swap the connected device on the fly without 
 restarting the GStreamer session.
 
-**Stability:** Can not say anything about the stability yet. No issues so far.
+**Stability:** No issues regarding stability so far.
 
 **Problems:**
+* There is an issue where the first frame captured is a black 720x486px frame. A workaround for this is to, manually, recall `get_frame()`. More information about this, see [issue #381](https://github.com/stb-tester/stb-tester/issues/381).
 * GStreamer 1.8.1 doesn't play well with aRGB video sources (e.g. FireTV, PS4) when 
 setting the mode manually. Use "mode=auto" until the next GStreamer version is available.
 * When using "mode=auto" with GStreamer >v1.7.2, the video output window stays small no
