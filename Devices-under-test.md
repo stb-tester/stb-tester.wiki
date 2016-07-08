@@ -5,9 +5,9 @@
 | [XBox 360]          | lirc http://lirc.sourceforge.net/remotes/microsoft/Xbox360   | 
 | [XBox ONE]          | lirc http://forum.kodi.tv/showthread.php?tid=190487          |
 | [Playstation 3]     | Bluetooth, can use [ONE FOR ALL Smart Control PS3] with lirc |
-| [Playstation 4]     | Bluetooth, try [GIMX]?                                       |
+| [Playstation 4]     | Bluetooth, [HDMI CEC], possibly [GIMX]?                      |
 | [Amazon Fire TV]    | Bluetooth, USB (Maybe try https://flirc.tv/more/flirc-usb with lirc), [adb] (https://developer.amazon.com/public/solutions/devices/fire-tv/docs/connecting-adb-over-network). |
-| [Now TV]            | lirc                                                         |
+| [Now TV]            | lirc, ([roku.lircd.conf]) or HTTP with `control=roku:<hostname>` |
 | [Roku]              | lirc ([roku.lircd.conf]) or HTTP with `control=roku:<hostname>` |
 | Freesat STB (humax) | lirc?                                                        |
 | Freeviewplay STB (Humax) | lirc?                                                   |
@@ -28,3 +28,4 @@
 [ONE FOR ALL Smart Control PS3]: http://www.oneforall.co.uk/urc7965-smartcontrol-ps3.html
 [GIMX]: http://gimx.fr
 [adb]: http://stackoverflow.com/questions/7789826/adb-shell-input-events
+[HDMI CEC]: https://github.com/stb-tester/stb-tester/pull/378
