@@ -87,7 +87,8 @@ the correct video mode automatically. This is really convenient as it allows you
 change the device's resolution or hot-swap the connected device on the fly without 
 restarting the GStreamer session.
 
-**Stability:** No issues regarding stability so far.
+**Stability:**
+* I've noticed an issue when continuously using the card under Ubuntu 16.04, GStreamer 1.8.1 and Blackmagic Desktop Video Drivers 10.5.4+. After certain time (can vary from 14h to several days), the card fails to stream the video signal while no obvious errors can be observed (well, excepts for occasional colord-sane crash after rebooting). I the get the black screen in GStreamer and the Blackmagic Media Express software. Neither rebooting nor reinstalling/downgrading the drivers helps. I was able to reproduce it with several Pro 4K cards on different machines (identical HW though). The only reliable workaround is to power off the machine for a couple of minutes. Then the issue resolves by itself. Might be some sort of a memory leak. Anyway, what I do know is to shutdown the system at midnight via /etc/crontab and let it wake up shortly after by utilizing the Wake Up Alarm option in the BIOS.
 
 **Problems:**
 * There is an issue where the first frame captured is a black 720x486px frame. A workaround for this is to, manually, recall `get_frame()`. More information about this, see [issue #381](https://github.com/stb-tester/stb-tester/issues/381).
