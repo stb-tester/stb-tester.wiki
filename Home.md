@@ -24,7 +24,6 @@ Writing test scripts:
 Rig set-up:
 
 * [[Getting started with stb-tester]]
-* [[Using Jenkins for test scheduling & reporting]]
 * [[Video-capture hardware for DIY stb-tester rigs]]
 * [[Infrared hardware for DIY stb-tester rigs]]
 * [[How to configure LIRC]]
