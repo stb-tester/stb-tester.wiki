@@ -7,10 +7,9 @@ The authors of stb-tester don't recommend *any* of this hardware; they all have
 problems of one kind or another: crashing, freezing, glitches & artifacts,
 lossy capture, buggy mode-change handling, incompatible differences across
 driver versions, etc.  For reliable, well tested and supported hardware buy the
-[stb-tester ONE] or [stb-tester EIGHT].
+[stb-tester ONE].
 
 [stb-tester ONE]: https://stb-tester.com/solutions
-[stb-tester EIGHT]: https://stb-tester.com/solutions
 
 
 Blackmagic Intensity Pro
