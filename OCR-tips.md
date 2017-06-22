@@ -34,7 +34,7 @@ in the way when reading characters and words with a different structure.
 Looking for the text "EastEnders":
 
     text = stbt.ocr(region=stbt.Region(52, 34, 120, 50))
-    assert fuzzy_match(text, "EastEnders)
+    assert fuzzy_match(text, "EastEnders")
 
 ## Matching serial numbers
 
