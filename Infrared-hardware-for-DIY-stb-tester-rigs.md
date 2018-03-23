@@ -5,6 +5,8 @@ or post the details to the [mailing list](mailto:stb-tester@googlegroups.com).
 RedRat3-II
 ----------
 
+**Discontinued in 2017**
+
 The [RedRat3-II] is a USB infrared receiver and emitter. We recommend the
 RedRat3-II for recording your remote control's infrared protocol, and for test
 rigs with a single system-under-test. For large test rigs we recommend the
