@@ -1,8 +1,7 @@
 [LIRC] is the Linux Infrared Remote Control system. LIRC supports many
 different models of infrared hardware; an [incomplete list] is maintained at
-the LIRC website. We have personally tested and vetted a small set of infrared
-hardware for use with stb-tester: See
-[[Infrared hardware for DIY stb-tester rigs]].
+the LIRC website. Some hardware that has been tested by users in the community
+is listed in [[Infrared hardware for DIY stb-tester rigs]].
 
 Install LIRC
 ------------
