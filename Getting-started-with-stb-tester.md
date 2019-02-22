@@ -8,7 +8,7 @@ We officially support Ubuntu 18.04, 64-bit.
 
 ### On Ubuntu
 
-We provide pre-built packages for Ubuntu 14.04 and 16.04 via an Ubuntu
+We provide pre-built packages for Ubuntu 16.04 and 18.04 via an Ubuntu
 [Personal Package Archive (PPA)].
 
 * Add the PPA:
