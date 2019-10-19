@@ -24,13 +24,6 @@ Google for a "system administration guide" for your system if you don't know
 where the system logs are, and for more details on stopping and starting
 services.
 
-If you need help with setting up LIRC on Ubuntu, then use the virtual machine
-provided by stb-tester, which already has LIRC installed and configured. All
-it's missing is a configuration file for your specific remote control's
-infrared protocol, so you'll still have to record one (see below). For
-instructions on using this virtual machine see [extra/vm] in the stb-tester
-sources.
-
 Remote control config file
 --------------------------
 
