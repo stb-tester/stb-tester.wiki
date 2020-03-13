@@ -360,5 +360,5 @@ of lines of output).
 [Hauppauge HD PVR]: http://www.hauppauge.com/site/products/data_hdpvr.html
 [RPM Fusion free]: http://rpmfusion.org/Configuration
 ["Media Formats and Pad Capabilities"]: http://docs.gstreamer.com/display/GstSDK/Basic+tutorial+6%3A+Media+formats+and+Pad+Capabilities
-["Debugging tools"]: http://docs.gstreamer.com/display/GstSDK/Basic+tutorial+11%3A+Debugging+tools
+["Debugging tools"]: https://gstreamer.freedesktop.org/documentation/tutorials/basic/debugging-tools.html?gi-language=c
 
