@@ -12,7 +12,6 @@ For commercial support and turn-key test rigs see [Stb-tester.com](https://stb-t
 <!-- this comment is necessary to get the right separation between the two lists -->
 
 * [[Introducing stb-tester]]
-* [[stbt batch: Stb-tester's bulk test running and reporting tool]]
 * [[Unix Shell tutorial]]
 
 Writing test scripts:
