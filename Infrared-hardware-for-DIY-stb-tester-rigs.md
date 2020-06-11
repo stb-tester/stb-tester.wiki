@@ -79,6 +79,17 @@ the IguanaIR. On newer kernels (>=3.6) disable the in-kernel driver (see
 [ticket 285](http://iguanaworks.net/projects/IguanaIR/ticket/285)). Finally,
 configure stb-tester to use LIRC (see [[How to configure LIRC]]).
 
+RedRat X
+--------
+
+From version 31 stb-tester also supports the [RedRat-X] IR blaster. The RedRat-X has a total of 4 IR outputs and is ideal for smaller test rigs. It has both USB and ethernet connectivity but stb-tester only supports the ethernet interface.
+
+**Driver:** N/A
+
+**Cost:** ~US$380
+
+**Configuration:** Same as for the RedRat irNetBox
+
 
 [RedRat3-II]: http://www.redrat.co.uk/products/index.html
 [LIRC]: http://www.lirc.org
@@ -89,3 +100,4 @@ configure stb-tester to use LIRC (see [[How to configure LIRC]]).
 [irnetbox-proxy]: https://github.com/stb-tester/stb-tester/blob/master/irnetbox-proxy
 [IguanaWorks USB IR Transceiver]: http://iguanaworks.net/products/usb-ir-transceiver/
 [IguanaWorks's instructions]: http://iguanaworks.net/projects/IguanaIR/wiki/GettingStarted
+[RedRat-X]: https://www.redrat.co.uk/products/redrat-x/
