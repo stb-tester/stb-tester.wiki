@@ -205,6 +205,25 @@ high requirements on the CPU and bandwidth of the host PC.
 **Stability:** Around 1% of video captures exhibit a distinct colour tint,
 strong enough to make stb-tester's image matching fail.
 
+Magewell Pro Capture HDMI
+-------------------------
+
+The [Magewell Pro Capture HDMI](http://www.magewell.com/products/pro-capture-hdmi) is an affordable PCIe video-capture card that works well with stb-tester.
+
+**In:** HDMI (no HDCP); HD Component; Composite; S-Video. Out: Raw video over PCIe bus.
+
+**Driver:** Closed-source Linux driver.
+
+**Cost:** ~US$299.
+
+**Configuration:**
+You are required to set resolution and frame rate in your source pipeline. The stbt.conf file should look like this:
+
+    [global]
+    source_pipeline = v4l2src device=/dev/video0 ! video/x-raw, width=1920, height=1080, framerate=30/1
+
+**Stability:** A single Pro Capture card is very stable and has no reported issues with stb-tester.
+
 Standard Definition
 -------------------
 
