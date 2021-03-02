@@ -53,6 +53,7 @@ reboot the PC) or worse, crash the PC.
   kernel, which is ancient. Otherwise we saw the Blackmagic driver causing
   random memory corruption (of other processes' memory!).
 
+
 Blackmagic Intensity Pro 4K
 ---------------------------
 
@@ -223,6 +224,29 @@ You are required to set resolution and frame rate in your source pipeline. The s
     source_pipeline = v4l2src device=/dev/video0 ! video/x-raw, width=1920, height=1080, framerate=30/1
 
 **Stability:** A single Pro Capture card is very stable and has no reported issues with stb-tester.
+
+
+TBS2603se Professional HD H.265/H.264 HDMI Video Encoder
+--------------------------------------------------------
+The TBS2603se is a relatively inexpensive 2k HDMI Video Encoder that can stream RTMP and RTSP. In RTSP mode there is no need to run any separate server.
+
+**In:** HDMI (no HDCP). **Out:** H.264/H.265 RTMP and RTSP.
+
+**Driver:** Not applicable (it's an external streaming device).
+
+**Cost:** ~US$200.
+
+**Configuration:** 
+
+    [global]
+    source_pipeline = rtspsrc location=rtsp://<ip_of_device>/stream0 ! rtph264depay
+
+**Stability:**
+* If not used for a while, can sometimes need restarting.
+
+**Problems:**
+* Not 4k-capable.
+
 
 Standard Definition
 -------------------
