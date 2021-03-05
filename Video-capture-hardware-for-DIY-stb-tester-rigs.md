@@ -242,7 +242,7 @@ The TBS2603se is a relatively inexpensive 2k HDMI Video Encoder that can stream 
     source_pipeline = rtspsrc location=rtsp://<ip_of_device>/stream0 ! rtph264depay
 
 **Stability:**
-* If not used for a while, can sometimes need restarting.
+* We suspect it has a slow memory leak, that has occasionally meant it needs rebooting (you can set the reboot on a timer in the UI).
 
 **Problems:**
 * Not 4k-capable.
