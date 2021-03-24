@@ -246,6 +246,7 @@ The TBS2603se is a relatively inexpensive 2k HDMI Video Encoder that can stream 
 
 **Problems:**
 * Not 4k-capable.
+* No Dolby Digital
 
 
 Standard Definition
